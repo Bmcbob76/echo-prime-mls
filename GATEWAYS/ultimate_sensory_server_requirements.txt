@@ -1,0 +1,26 @@
+# ECHO XV4 - Ultimate Sensory Server Dependencies
+# Commander Bobby Don McWilliams II - Authority 11.0
+
+# Core MCP Framework
+mcp>=0.9.0
+
+# Audio/Hearing
+pyaudio>=0.2.14
+SpeechRecognition>=3.10.0
+numpy>=1.24.0
+
+# Vision/OCR
+opencv-python>=4.8.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Emotion Detection
+fer>=22.5.0
+tensorflow>=2.13.0  # Required by fer
+mtcnn>=0.1.1  # Face detection for emotion
+
+# Optional: Hardware Sensor Support
+# Uncomment if connecting physical sensors:
+# Adafruit-DHT>=1.4.0  # Temperature/Humidity
+# adafruit-circuitpython-bme280>=2.6.0  # Environmental
+# RPi.GPIO>=0.7.1  # Raspberry Pi GPIO (if using Pi)

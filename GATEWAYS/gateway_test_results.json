@@ -1,0 +1,154 @@
+[
+  {
+    "server": "UNIFIED_MCP_MASTER",
+    "path": "UNIFIED_MCP_MASTER/unified_mcp_master_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.3019719123840332
+  },
+  {
+    "server": "DEVELOPER_GATEWAY",
+    "path": "DEVELOPER_GATEWAY/developer_gateway_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.28130006790161133
+  },
+  {
+    "server": "GS343_GATEWAY",
+    "path": "GS343_GATEWAY/gs343_gateway_mcp.py",
+    "status": "online_no_response",
+    "tools": [],
+    "error": null,
+    "response_time": 0.8994693756103516
+  },
+  {
+    "server": "WINDOWS_GATEWAY",
+    "path": "WINDOWS_GATEWAY/windows_gateway_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.33335328102111816
+  },
+  {
+    "server": "VSCODE_GATEWAY",
+    "path": "VSCODE_GATEWAY/vscode_gateway_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 4.4036338329315186
+  },
+  {
+    "server": "VSCODE_API",
+    "path": "VSCODE_API/vscode_api_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.4529697895050049
+  },
+  {
+    "server": "VOICE_SYSTEM_HUB",
+    "path": "VOICE_SYSTEM_HUB/voice_system_hub_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 1.1669092178344727
+  },
+  {
+    "server": "MEMORY_ORCHESTRATION",
+    "path": "MEMORY_ORCHESTRATION_SERVER/memory_orchestration_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.32744288444519043
+  },
+  {
+    "server": "HEALING_ORCHESTRATOR",
+    "path": "HEALING_ORCHESTRATOR/healing_orchestrator_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.3111424446105957
+  },
+  {
+    "server": "HARVESTERS_GATEWAY",
+    "path": "HARVESTERS_GATEWAY/harvesters_gateway_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.3170323371887207
+  },
+  {
+    "server": "TRAINERS_GATEWAY",
+    "path": "TRAINERS_GATEWAY/trainers_gateway_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.30411767959594727
+  },
+  {
+    "server": "CRYSTAL_MEMORY_HUB",
+    "path": "CRYSTAL_MEMORY_HUB/crystal_memory_hub_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.38356637954711914
+  },
+  {
+    "server": "DESKTOP_COMMANDER",
+    "path": "DESKTOP_COMMANDER/desktop_commander_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.2862553596496582
+  },
+  {
+    "server": "NETWORK_GUARDIAN",
+    "path": "NETWORK_GUARDIAN/network_guardian_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.27953624725341797
+  },
+  {
+    "server": "OCR_SCREEN",
+    "path": "OCR_SCREEN/ocr_screen_mcp.py",
+    "status": "online_no_response",
+    "tools": [],
+    "error": null,
+    "response_time": 0.47743701934814453
+  },
+  {
+    "server": "EPCP3O_AGENT",
+    "path": "EPCP3O_AGENT/epcp3o_agent_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.2507760524749756
+  },
+  {
+    "server": "MASTER_ORCHESTRATOR_HUB",
+    "path": "MASTER_ORCHESTRATOR_HUB/master_orchestrator_hub_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.2197425365447998
+  },
+  {
+    "server": "WINDOWS_OPERATIONS",
+    "path": "WINDOWS_OPERATIONS/windows_operations_mcp.py",
+    "status": "online",
+    "tools": {},
+    "error": null,
+    "response_time": 0.3239552974700928
+  },
+  {
+    "server": "ULTIMATE_SENSORY",
+    "path": "ultimate_sensory_server.py",
+    "status": "online_no_response",
+    "tools": [],
+    "error": null,
+    "response_time": 0.3487212657928467
+  }
+]

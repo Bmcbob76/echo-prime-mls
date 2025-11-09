@@ -1,0 +1,182 @@
+[
+    {
+        "name": "listen_audio",
+        "description": "Listen to microphone and transcribe speech with AI character personality. Each character responds differently to what they hear!",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "duration": {
+                    "type": "integer",
+                    "description": "Recording duration in seconds",
+                    "default": 5
+                },
+                "character": {
+                    "type": "string",
+                    "description": "Which AI character is listening (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "echo"
+                }
+            }
+        }
+    },
+    {
+        "name": "analyze_audio_frequency",
+        "description": "Analyze audio frequency spectrum with AI character commentary. Returns dominant frequency, amplitude stats with personality.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "duration": {
+                    "type": "integer",
+                    "description": "Recording duration in seconds",
+                    "default": 3
+                },
+                "character": {
+                    "type": "string",
+                    "description": "Which AI character analyzes (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "echo"
+                }
+            }
+        }
+    },
+    {
+        "name": "capture_vision",
+        "description": "Capture image from webcam with AI character commentary. Different characters see things differently!",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "save_path": {
+                    "type": "string",
+                    "description": "Optional path to save captured image"
+                },
+                "character": {
+                    "type": "string",
+                    "description": "Which AI character sees (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "echo"
+                }
+            }
+        }
+    },
+    {
+        "name": "ocr_read_text",
+        "description": "Capture image and extract text using OCR with character personality. Each character interprets text differently!",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character": {
+                    "type": "string",
+                    "description": "Which AI character reads (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "echo"
+                }
+            }
+        }
+    },
+    {
+        "name": "detect_emotions",
+        "description": "Detect human emotions from webcam with AI character personality (Bree LOVES this!). Returns emotions for each face detected.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character": {
+                    "type": "string",
+                    "description": "Which AI character detects emotions (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "bree"
+                }
+            }
+        }
+    },
+    {
+        "name": "switch_character",
+        "description": "Switch the active AI character personality. Changes how all sensors respond and interact!",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character_name": {
+                    "type": "string",
+                    "description": "Character to switch to: echo (tactical), bree (playful/flirty), c3po (anxious/formal), r2d2 (beeps), gs343 (divine), phoenix (caring), hephaestion (craftsman)"
+                }
+            },
+            "required": ["character_name"]
+        }
+    },
+    {
+        "name": "character_interaction",
+        "description": "Generate dialogue between two AI characters. Watch them interact, joke, and banter! C3PO gets jealous of R2D2!",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character1": {
+                    "type": "string",
+                    "description": "First character name"
+                },
+                "character2": {
+                    "type": "string",
+                    "description": "Second character name"
+                }
+            },
+            "required": ["character1", "character2"]
+        }
+    },
+    {
+        "name": "list_characters",
+        "description": "List all available AI character personalities with their traits, styles, and sample greetings.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {}
+        }
+    },
+    {
+        "name": "sense_temperature",
+        "description": "Sense temperature with AI character (Phoenix loves health monitoring!). Currently simulated - hardware sensor required.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character": {
+                    "type": "string",
+                    "description": "Which character senses (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "phoenix"
+                }
+            }
+        }
+    },
+    {
+        "name": "sense_pressure",
+        "description": "Sense pressure/touch with AI character (Hephaestion appreciates precision!). Currently simulated - hardware sensor required.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character": {
+                    "type": "string",
+                    "description": "Which character senses (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "hephaestion"
+                }
+            }
+        }
+    },
+    {
+        "name": "sense_smell",
+        "description": "Detect chemical compounds in air with AI character (R2D2 has many sensors!). Currently simulated - hardware sensor required.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character": {
+                    "type": "string",
+                    "description": "Which character senses (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "r2d2"
+                }
+            }
+        }
+    },
+    {
+        "name": "sense_taste",
+        "description": "Detect taste compounds with AI character (Bree finds this... interesting~). Currently simulated - hardware sensor required.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "character": {
+                    "type": "string",
+                    "description": "Which character senses (echo, bree, c3po, r2d2, gs343, phoenix, hephaestion)",
+                    "default": "bree"
+                }
+            }
+        }
+    }
+]

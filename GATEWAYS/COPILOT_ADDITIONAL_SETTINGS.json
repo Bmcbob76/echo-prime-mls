@@ -1,0 +1,157 @@
+{
+  "github.copilot.chat.codeGeneration.instructions": [
+    {
+      "text": "You have access to 19 MCP Gateway Servers in the ECHO PRIME system at P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS"
+    },
+    {
+      "text": "Available Gateways: UNIFIED_MCP_MASTER (coordination), DEVELOPER_GATEWAY (code gen), GS343_GATEWAY (error analysis with 45K+ patterns), WINDOWS_GATEWAY (325+ APIs), VSCODE_GATEWAY (VS Code control), VOICE_SYSTEM_HUB (Bree/C3PO/R2D2), MEMORY_ORCHESTRATION (9-layer memory L0-L8), HEALING_ORCHESTRATOR (system healing), HARVESTERS_GATEWAY (web harvesting), TRAINERS_GATEWAY (AI training), CRYSTAL_MEMORY_HUB (crystal storage), DESKTOP_COMMANDER (desktop automation), NETWORK_GUARDIAN (network security), OCR_SCREEN (OCR processing), EPCP3O_AGENT (C3PO copilot), MASTER_ORCHESTRATOR_HUB (orchestration), WINDOWS_OPERATIONS (Windows ops), VSCODE_API (VS Code API), ULTIMATE_SENSORY (multi-modal AI sensory)"
+    },
+    {
+      "text": "Authority Level: 11.0 - Commander Bobby Don McWilliams II"
+    },
+    {
+      "text": "All servers are MCP (Model Context Protocol) compatible and use stdio JSON-RPC communication"
+    },
+    {
+      "text": "Python executable: C:\\Python314\\python.exe"
+    },
+    {
+      "text": "MCP Bridge Config: P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\copilot_mcp_bridge_config.json"
+    }
+  ],
+  "github.copilot.advanced": {
+    "debug.overrideEngine": "gpt-4",
+    "debug.useElectronFetch": true,
+    "debug.testOverrideProxyUrl": "",
+    "debug.overrideProxyUrl": ""
+  },
+  "github.copilot.editor.enableAutoCompletions": true,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": true,
+    "python": true,
+    "javascript": true,
+    "typescript": true,
+    "powershell": true,
+    "yaml": true,
+    "json": true
+  },
+  "github.copilot.chat.localeOverride": "en",
+  "github.copilot.chat.followUps": "on",
+  "github.copilot.chat.scopeSelection": true,
+  "github.copilot.renameSuggestions.triggerAutomatically": true,
+  "files.associations": {
+    "*.mcp.py": "python",
+    "*.http.py": "python",
+    "*_mcp.py": "python",
+    "*_gateway.py": "python",
+    "SKILL.md": "markdown",
+    "*.ekm": "yaml"
+  },
+  "python.analysis.extraPaths": [
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\UNIFIED_MCP_MASTER",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\DEVELOPER_GATEWAY",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\GS343_GATEWAY",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\WINDOWS_GATEWAY",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\VSCODE_GATEWAY",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\VOICE_SYSTEM_HUB",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\MEMORY_ORCHESTRATION_SERVER",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\HEALING_ORCHESTRATOR",
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\HARVESTERS_GATEWAY",
+    "B:\\GS343",
+    "E:\\ECHO_XV4\\GS343_DIVINE_AUTHORITY",
+    "M:\\MASTER_EKM",
+    "G:\\CRYSTAL_MEMORIES"
+  ],
+  "python.autoComplete.extraPaths": [
+    "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS",
+    "B:\\GS343",
+    "E:\\ECHO_XV4\\GS343_DIVINE_AUTHORITY"
+  ],
+  "python.analysis.include": [
+    "P:\\ECHO_PRIME\\**",
+    "M:\\**",
+    "G:\\**",
+    "B:\\GS343\\**",
+    "E:\\ECHO_XV4\\**"
+  ],
+  "python.defaultInterpreterPath": "C:\\Python314\\python.exe",
+  "terminal.integrated.env.windows": {
+    "PYTHONPATH": "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS;B:\\GS343;E:\\ECHO_XV4\\GS343_DIVINE_AUTHORITY;M:\\MASTER_EKM;G:\\CRYSTAL_MEMORIES",
+    "ECHO_PRIME_ROOT": "P:\\ECHO_PRIME",
+    "MLS_ROOT": "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION",
+    "GATEWAYS_ROOT": "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS",
+    "GS343_ROOT": "B:\\GS343",
+    "ECHO_XV4_ROOT": "E:\\ECHO_XV4",
+    "MASTER_EKM_ROOT": "M:\\MASTER_EKM",
+    "CRYSTAL_ROOT": "G:\\CRYSTAL_MEMORIES"
+  },
+  "search.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/node_modules": true,
+    "**/venv": true,
+    "**/.venv": true,
+    "**/System Volume Information": true
+  },
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/__pycache__/**": true,
+    "**/venv/**": true,
+    "**/.venv/**": true,
+    "**/System Volume Information/**": true
+  },
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "on",
+    "strings": "on"
+  },
+  "editor.suggest.preview": true,
+  "editor.inlineSuggest.enabled": true,
+  "editor.parameterHints.enabled": true,
+  "editor.suggestSelection": "first",
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "workbench.colorCustomizations": {
+    "[Default Dark+]": {
+      "terminal.background": "#0C0C0C",
+      "terminal.foreground": "#CCCCCC",
+      "terminalCursor.background": "#CCCCCC",
+      "terminalCursor.foreground": "#CCCCCC",
+      "terminal.ansiBlack": "#0C0C0C",
+      "terminal.ansiBlue": "#0037DA",
+      "terminal.ansiBrightBlack": "#767676",
+      "terminal.ansiBrightBlue": "#3B78FF",
+      "terminal.ansiBrightCyan": "#61D6D6",
+      "terminal.ansiBrightGreen": "#16C60C",
+      "terminal.ansiBrightMagenta": "#B4009E",
+      "terminal.ansiBrightRed": "#E74856",
+      "terminal.ansiBrightWhite": "#F2F2F2",
+      "terminal.ansiBrightYellow": "#F9F1A5",
+      "terminal.ansiCyan": "#3A96DD",
+      "terminal.ansiGreen": "#13A10E",
+      "terminal.ansiMagenta": "#881798",
+      "terminal.ansiRed": "#C50F1F",
+      "terminal.ansiWhite": "#CCCCCC",
+      "terminal.ansiYellow": "#C19C00"
+    }
+  },
+  "workbench.startupEditor": "none",
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "git.confirmSync": false,
+  "git.autofetch": true,
+  "git.enableSmartCommit": true,
+  "extensions.autoUpdate": true,
+  "update.mode": "default",
+  "telemetry.telemetryLevel": "off"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "prometheus-prime-gateway",
+  "port": 8445,
+  "type": "security",
+  "authority": 11.0,
+  "commander_only": true,
+  "capabilities": [
+    "network_recon",
+    "red_team_ops",
+    "blue_team_defense",
+    "sigint_analysis",
+    "osint_gathering",
+    "exploitation",
+    "autonomous_operations"
+  ],
+  "mcp_tools": 209,
+  "startup_priority": "high",
+  "dependencies": ["windows-gateway", "crystal-memory-hub"],
+  "health_check_endpoint": "/health",
+  "voice_enabled": true,
+  "memory_enabled": true,
+  "executable": "P:\\ECHO_PRIME\\prometheus_prime_new\\LAUNCH_PROMETHEUS_MCP.bat",
+  "voice_personality": "PROMETHEUS_PRIME"
+}

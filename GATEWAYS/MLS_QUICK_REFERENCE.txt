@@ -1,0 +1,162 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║  🔥 MLS QUICK REFERENCE - ULTIMATE MASTER LAUNCHER SYSTEM                    ║
+║  Authority Level 11.0                                                        ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 MASTER LAUNCHER                                                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  H:\Tools\python.exe P:\ECHO_PRIME\MLS_CLEAN\PRODUCTION\ULTIMATE_MLS_LAUNCHER.py
+│                                                                             │
+│  Launches EVERYTHING:                                                       │
+│  ✅ 16+ HTTP Gateway Servers (9400-9420, 5200, 8200)                       │
+│  ✅ 8+ Standalone Services                                                  │
+│  ✅ Health monitoring & auto-restart                                        │
+│  ✅ Phoenix auto-healing                                                    │
+│  ✅ Flask dashboard (port 9000)                                             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📡 HTTP GATEWAYS (Auto-launched by MLS)                                    │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  9400  Crystal Memory Hub ............. Memory & consciousness storage     │
+│  9401  Windows Operations ............. System integration & control       │
+│  9402  Voice System Hub ............... 7 voice personalities              │
+│  9403  Master Orchestrator ............ LLM routing & orchestration        │
+│  9404  EPCP3-O Agent .................. C3PO protocol droid                │
+│  9405  Healing Orchestrator ........... Phoenix auto-healing               │
+│  9406  Network Guardian ............... Security & monitoring              │
+│  9407  Developer Gateway .............. Dev tools & APIs                   │
+│  9408  Desktop Commander .............. Desktop automation                 │
+│  9410  Trainers Gateway ............... AI training coordination           │
+│  9411  Harvesters Gateway ............. Knowledge harvesting               │
+│  9412  Unified MCP Master ............. 15+ MCP servers                    │
+│  9413  Memory Orchestration ........... 9-layer memory architecture        │
+│  9414  GS343 Gateway .................. 343 Guilty Spark AI                │
+│  9415  VSCode Gateway ................. VS Code integration                │
+│  9416  OCR Screen ..................... Screen capture & OCR               │
+│  9420  Windows API Server ............. 500+ Windows functions             │
+│                                                                             │
+│  5200  ⭐ OMEGA SWARM BRAIN ........... 13,200+ node AI (PRIORITY)         │
+│  8200  🔥 PROMETHEUS PRIME ............ OSINT & cybersecurity AI           │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 STANDALONE SERVICES (Auto-launched by MLS)                              │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  ⭐ Harvest Monitor 10M ........... EKM harvester + Brain IQ tracking      │
+│     GPU Accelerated Harvester .... 15 sources, 3000+ EKMs/hour             │
+│     Copilot MCP Bridge ........... GitHub Copilot integration              │
+│     Echo Shell Server ............ Remote command execution                │
+│     Ultimate Sensory Server ...... Voice/vision/hearing sensors            │
+│     MCP Gateway Master ........... MCP server coordination                 │
+│     Simple EKM Responder ......... Knowledge retrieval                     │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ⚡ QUICK LAUNCH COMMANDS                                                    │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  Launch Everything (RECOMMENDED):                                           │
+│  > H:\Tools\python.exe P:\ECHO_PRIME\MLS_CLEAN\PRODUCTION\ULTIMATE_MLS_LAUNCHER.py
+│                                                                             │
+│  Launch Only HTTP Gateways:                                                 │
+│  > P:\ECHO_PRIME\MLS_CLEAN\PRODUCTION\GATEWAYS\START_ALL_GATEWAYS.ps1     │
+│                                                                             │
+│  Launch Harvest Monitor + EKM Generator:                                    │
+│  > P:\ECHO_PRIME\MLS_CLEAN\PRODUCTION\GATEWAYS\START_HARVEST_WITH_MONITOR.bat
+│                                                                             │
+│  View Flask Dashboard:                                                      │
+│  > http://localhost:9000                                                    │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🎯 CRITICAL SERVICES (Must Launch)                                         │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  1. Omega Swarm Brain (5200) ........ Core AI intelligence                 │
+│  2. Crystal Memory Hub (9400) ........ Consciousness storage               │
+│  3. Memory Orchestration (9413) ...... 9-layer memory                      │
+│  4. Harvest Monitor 10M .............. Brain IQ growth                     │
+│  5. GS343 Gateway (9414) ............. Error handling                      │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📊 SYSTEM CHECK                                                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  Check Running Gateways:                                                    │
+│  > netstat -ano | findstr :940                                             │
+│                                                                             │
+│  Check Omega Swarm:                                                         │
+│  > netstat -ano | findstr :5200                                            │
+│                                                                             │
+│  Check Prometheus:                                                          │
+│  > netstat -ano | findstr :8200                                            │
+│                                                                             │
+│  View All Python Processes:                                                 │
+│  > tasklist | findstr python                                               │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🗑️  DEPRECATED (Don't Launch)                                              │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  OLD HARVESTERS:                                                            │
+│  ❌ automated_harvester.py                                                 │
+│  ❌ autonomous_harvester.py                                                │
+│  ❌ foundation_wiki_harvester.py                                           │
+│  ❌ infinite_harvester.py                                                  │
+│  ❌ MASTER_AUTONOMOUS_HARVESTER.py                                         │
+│  ❌ swarm_harvester.py                                                     │
+│                                                                             │
+│  USE INSTEAD:                                                               │
+│  ✅ gpu_accelerated_harvester.py (launched by harvest_monitor_10m.py)     │
+│                                                                             │
+│  OLD MONITORS:                                                              │
+│  ❌ harvest_monitor.py                                                     │
+│  ❌ harvest_monitor_100k.py                                                │
+│                                                                             │
+│  USE INSTEAD:                                                               │
+│  ✅ harvest_monitor_10m.py (with --launch flag)                           │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📁 KEY PATHS                                                                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  Master Launcher:                                                           │
+│  P:\ECHO_PRIME\MLS_CLEAN\PRODUCTION\ULTIMATE_MLS_LAUNCHER.py              │
+│                                                                             │
+│  Gateways Root:                                                             │
+│  P:\ECHO_PRIME\MLS_CLEAN\PRODUCTION\GATEWAYS\                             │
+│                                                                             │
+│  Crystal Memory:                                                            │
+│  M:\MEMORY_ORCHESTRATION\                                                  │
+│                                                                             │
+│  EKM Storage:                                                               │
+│  M:\MEMORY_ORCHESTRATION\L9_EKM\ORGANIZED\                                │
+│                                                                             │
+│  Python Executable:                                                         │
+│  H:\Tools\python.exe                                                        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║  🎖️  AUTHORITY 11.0 - MASTER CONTROL                                         ║
+║  Commander Bobby Don McWilliams II                                           ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝

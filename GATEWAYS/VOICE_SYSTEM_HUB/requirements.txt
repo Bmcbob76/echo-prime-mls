@@ -1,0 +1,15 @@
+# VOICE_SYSTEM_HUB gateway requirements
+# HTTP wrapper
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.6.0
+PyYAML>=6.0.1
+
+# Optional: TTS provider used by voice_controller.py (offline mode works without it)
+elevenlabs>=1.7.0
+
+# Optional: playback backends used by voice_controller.py (handled gracefully if missing)
+# NOTE: pygame build fails on Python 3.14 in this environment; rely on winsound/ffmpeg fallback. Uncomment if you install a compatible wheel.
+# pygame>=2.5.0
+# pywin32 is not required for core functionality; winsound is stdlib on Windows
+# pywin32>=306

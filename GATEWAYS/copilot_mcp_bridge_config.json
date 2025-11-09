@@ -1,0 +1,196 @@
+{
+  "mcpServers": {
+    "ultimate-sensory": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\ultimate_sensory_server.py"
+      ],
+      "env": {},
+      "description": "Ultimate Sensory Integration Server - Multi-Modal AI Character Sensory Server with audio, vision, OCR, emotion detection",
+      "capabilities": [
+        "listen_audio",
+        "analyze_audio_frequency",
+        "capture_vision",
+        "ocr_read_text",
+        "detect_emotions",
+        "switch_character",
+        "character_interaction",
+        "list_characters",
+        "sense_temperature",
+        "sense_pressure",
+        "sense_smell",
+        "sense_taste"
+      ]
+    },
+    "unified-mcp-master": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\UNIFIED_MCP_MASTER\\unified_mcp_master_mcp.py"
+      ],
+      "env": {},
+      "description": "Unified MCP Master - Central coordination hub for all MCP servers",
+      "capabilities": [
+        "mcpmaster_health",
+        "mcpmaster_list_servers",
+        "mcpmaster_route",
+        "mcpmaster_capabilities"
+      ]
+    },
+    "windows-gateway": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\WINDOWS_GATEWAY\\windows_gateway_mcp.py"
+      ],
+      "env": {},
+      "description": "Windows Gateway - 325+ Windows API Endpoints for complete system management",
+      "http_endpoint": "http://localhost:8000",
+      "capabilities": [
+        "system_monitoring",
+        "process_management",
+        "hardware_control",
+        "network_operations",
+        "file_operations",
+        "security_management",
+        "ocr_processing",
+        "echo_prime_integration"
+      ]
+    },
+    "crystal-memory-hub": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\CRYSTAL_MEMORY_HUB\\crystal_memory_hub_mcp.py"
+      ],
+      "env": {},
+      "description": "Crystal Memory Hub - Advanced memory storage and retrieval system"
+    },
+    "desktop-commander": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\DESKTOP_COMMANDER\\desktop_commander_mcp.py"
+      ],
+      "env": {},
+      "description": "Desktop Commander - Complete desktop automation and control"
+    },
+    "developer-gateway": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\DEVELOPER_GATEWAY\\developer_gateway_mcp.py"
+      ],
+      "env": {},
+      "description": "Developer Gateway - Development tools and workflows"
+    },
+    "vscode-gateway": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\VSCODE_GATEWAY\\vscode_gateway_mcp.py"
+      ],
+      "env": {},
+      "description": "VSCode Gateway - VS Code integration and automation"
+    },
+    "vscode-api": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\VSCODE_API\\vscode_api_mcp.py"
+      ],
+      "env": {},
+      "description": "VSCode API - Direct VS Code API access"
+    },
+    "network-guardian": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\NETWORK_GUARDIAN\\network_guardian_mcp.py"
+      ],
+      "env": {},
+      "description": "Network Guardian - Network security and monitoring"
+    },
+    "ocr-screen": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\OCR_SCREEN\\ocr_screen_mcp.py"
+      ],
+      "env": {},
+      "description": "OCR Screen - Multi-screen OCR and text extraction"
+    },
+    "gs343-gateway": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\GS343_GATEWAY\\gs343_gateway_mcp.py"
+      ],
+      "env": {},
+      "description": "GS343 Gateway - Archiver and knowledge preserver"
+    },
+    "epcp3o-agent": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\EPCP3O_AGENT\\epcp3o_agent_mcp.py"
+      ],
+      "env": {},
+      "description": "EPCP3-O Agent - Personal copilot with C3PO personality"
+    },
+    "voice-system-hub": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\VOICE_SYSTEM_HUB\\voice_system_hub_mcp.py"
+      ],
+      "env": {},
+      "description": "Voice System Hub - Voice synthesis and recognition"
+    },
+    "memory-orchestrator": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\MEMORY_ORCHESTRATION_SERVER\\memory_orchestration_mcp.py"
+      ],
+      "env": {},
+      "description": "Memory Orchestrator - Advanced memory management and orchestration"
+    },
+    "healing-orchestrator": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\HEALING_ORCHESTRATOR\\healing_orchestrator_mcp.py"
+      ],
+      "env": {},
+      "description": "Healing Orchestrator - System healing and recovery protocols"
+    },
+    "master-orchestrator-hub": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\MASTER_ORCHESTRATOR_HUB\\master_orchestrator_hub_mcp.py"
+      ],
+      "env": {},
+      "description": "Master Orchestrator Hub - Central orchestration for all systems"
+    },
+    "trainers-gateway": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\TRAINERS_GATEWAY\\trainers_gateway_mcp.py"
+      ],
+      "env": {},
+      "description": "Trainers Gateway - AI model training and management"
+    },
+    "harvesters-gateway": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\HARVESTERS_GATEWAY\\harvesters_gateway_mcp.py"
+      ],
+      "env": {},
+      "description": "Harvesters Gateway - Data harvesting and collection automation"
+    },
+    "windows-operations": {
+      "command": "python",
+      "args": [
+        "P:\\ECHO_PRIME\\MLS_CLEAN\\PRODUCTION\\GATEWAYS\\WINDOWS_OPERATIONS\\windows_operations_mcp.py"
+      ],
+      "env": {},
+      "description": "Windows Operations - Advanced Windows system operations"
+    }
+  },
+  "bridge_info": {
+    "version": "1.0.0",
+    "created_by": "GitHub Copilot Assistant",
+    "created_for": "Commander Bobby Don McWilliams II",
+    "authority_level": 11.0,
+    "timestamp": "2025-11-03",
+    "total_servers": 19,
+    "description": "Copilot MCP Bridge Configuration for ECHO PRIME Gateway Access"
+  }
+}

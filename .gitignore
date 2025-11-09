@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+
+# Virtual Environments
+.venv/
+venv/
+venv_gpu/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/*.log
+*.log
+
+# Secrets
+*.env
+.env
+*api_keychain*
+*.key
+*.pem
+
+# Test files
+test_*.py
+*_test.py
+
+# Temporary
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Audio cache (too large)
+AUDIO/VOICE_CACHE/
+
+# Git
+.git/
+*.lock
+
+# Archives
+*.zip
+*.tar.gz
+*.rar

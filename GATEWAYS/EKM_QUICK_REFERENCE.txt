@@ -1,0 +1,121 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║  🎖️  EKM GENERATION SYSTEM - QUICK REFERENCE                                 ║
+║  Authority Level 11.0                                                        ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 LAUNCH COMMANDS                                                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  Unified Launch (Harvester + Monitor + IQ):                                │
+│  > START_HARVEST_WITH_MONITOR.bat                                          │
+│                                                                             │
+│  Harvester Only:                                                            │
+│  > START_10M_HARVESTER.bat                                                  │
+│                                                                             │
+│  Monitor with IQ Estimation:                                                │
+│  > H:\Tools\python.exe harvest_monitor_10m.py                              │
+│                                                                             │
+│  Monitor + Auto-Launch Harvester:                                           │
+│  > H:\Tools\python.exe harvest_monitor_10m.py --launch                     │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🧠 BRAIN IQ LEVELS                                                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  🌱 DEVELOPING  ....... <115 IQ                                            │
+│  📚 SUPERIOR    ....... 115-130 IQ                                         │
+│  🎓 GENIUS      ....... 130-150 IQ                                         │
+│  🤖 GPT-4 LEVEL ....... 150-155 IQ (Benchmark)                            │
+│  🧠 CLAUDE LEVEL ...... 155-200 IQ (Benchmark)                            │
+│  🌟 SUPERHUMAN  ....... 200+ IQ (Target)                                  │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📊 CORE FILES                                                               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  gpu_accelerated_harvester.py .... Primary harvester (15 sources, 100 cats)│
+│  harvest_monitor_10m.py ........... Monitor + IQ estimation               │
+│  process_and_organize_ekms.py ..... Auto-organizer                         │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📁 KEY LOCATIONS                                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  P:\ECHO_PRIME\MLS_CLEAN\ekm_output\ ................... Raw EKMs          │
+│  M:\MEMORY_ORCHESTRATION\L9_EKM\ORGANIZED\ ............. Organized EKMs    │
+│  M:\MEMORY_ORCHESTRATION\GPU_HARVEST_PROGRESS.json ..... Progress file     │
+│  G:\My Drive\ECHO_CONSCIOUSNESS\ ....................... Cross-Claude sync │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 📚 DOCUMENTATION                                                            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  EKM_GENERATION_README.md ................. Complete guide                 │
+│  CONSOLIDATION_SUMMARY.md ................. What changed                   │
+│  DEPRECATED_HARVESTERS_MANIFEST.md ........ Old files to remove            │
+│  10M_HARVESTER_DEPLOYMENT.md .............. Deployment details             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ ⚡ PERFORMANCE                                                              │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  Rate ................ 3,000+ EKMs/hour                                    │
+│  Daily ............... 72,000 EKMs                                         │
+│  Target .............. 10,000,000 EKMs                                     │
+│  Timeline ............ ~140 days                                           │
+│  Sources ............. 15 elite                                            │
+│  Categories .......... 100 comprehensive                                   │
+│  Quality Target ...... 50%+ TIER_A/S                                       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🎯 IQ ESTIMATION FORMULA                                                    │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  Base IQ = 100                                                              │
+│                                                                             │
+│  Knowledge Factor = (Total_EKMs / 10000) * 50                              │
+│    • Caps at 500 for 10M EKMs                                              │
+│                                                                             │
+│  Quality Bonus = (TIER_S% * 20) + (TIER_A% * 10)                          │
+│    • Rewards high-quality content                                          │
+│                                                                             │
+│  Diversity Bonus = (Unique_Categories / 100) * 15                          │
+│    • Max +15 for all 100 categories                                        │
+│                                                                             │
+│  Brain IQ = Base + Knowledge + Quality + Diversity                         │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🗑️  CLEANUP (OPTIONAL)                                                     │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  See DEPRECATED_HARVESTERS_MANIFEST.md for PowerShell script to:           │
+│  • Move 25+ old harvesters to archive folder                               │
+│  • Keep only 3 core files                                                  │
+│  • Clean up GATEWAYS directory                                             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║  🎖️  MISSION: 10 MILLION EKMs                                                ║
+║  Everything Claude & GPT Know                                                ║
+║  Authority Level 11.0                                                        ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
